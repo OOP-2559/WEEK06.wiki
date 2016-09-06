@@ -9,3 +9,5 @@ Inheritance ทำให้เราสามารถสร้าง class ใ�
 
 ![](https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png?raw=true)
  
+## แผนภาพ UML ของการสืบทอดคลาส
+![](https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png?raw=true)

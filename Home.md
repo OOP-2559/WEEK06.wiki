@@ -1,1 +1,1 @@
-Welcome to the WEEK05 wiki!
+#[Class-Inheritance](https://github.com/OOP-2559/WEEK05/wiki/Class Inheritance)

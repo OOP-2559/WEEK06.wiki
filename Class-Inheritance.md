@@ -7,19 +7,5 @@ Inheritance ทำให้เราสามารถสร้าง class ใ�
 
 ##การสืบทอดคลาส
 
-
-
-```Csharp 
-public class Stock     
-{               
-    decimal currentPrice;        // private field เก็บข้อมูลอย่างเดียว ผู้ใช้จากภายนอกจะไม่เห็น
-    public decimal CurrentPrice  // public properties ทำหน้าที่ติดต่อกับโลกภายนอก
-    {
-        get { return currentPrice;}
-        set { currentPrice = value;}
-    }
-}
-
-// get{  } และ set{  } เรียกว่า accessor
-
-```
+![](https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png?raw=true)
+ 

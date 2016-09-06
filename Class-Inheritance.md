@@ -15,3 +15,7 @@ Inheritance ทำให้เราสามารถสร้าง class ใ�
  
  
 <a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png" align="left"  width="500" ></a><br>
+
+##Conceptual Diagram
+
+<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture3.png" align="left"  width="500" ></a><br>

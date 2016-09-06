@@ -7,7 +7,11 @@ Inheritance ทำให้เราสามารถสร้าง class ใ�
 
 ##การสืบทอดคลาส
 
-![](https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png?raw=true)
+ 
+ <a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png" width="500"></a>
+ 
  
 ## แผนภาพ UML ของการสืบทอดคลาส
-![](https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png?raw=true)
+ 
+ 
+<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png" align="left"  width="500" ></a><br>

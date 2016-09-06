@@ -6,16 +6,11 @@ Inheritance ทำให้เราสามารถสร้าง class ใ�
 อย่างไรก็ตาม derived class ไม่สามารถขจัดสิ่งที่ base class นิยามไว้
 
 ##การสืบทอดคลาส
-
- 
- <a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png" width="500"></a>
- 
- 
+<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture1.png" width="500"></a>
 ## แผนภาพ UML ของการสืบทอดคลาส
- 
- 
-<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png" align="left"  width="500" ></a><br>
+<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture2.png" width="500" ></a><br>
 
-##Conceptual Diagram
+## Conceptual Diagram
+<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture3.png" width="500" ></a><br>
 
-<a href="url"><img src="https://github.com/OOP-2559/WEEK05/blob/master/Picture3.png" align="left"  width="500" ></a><br>
+##ทุกๆ คลาส Derived จากคลาส object 
